@@ -1,0 +1,50 @@
+﻿name: Sync LeetCode Solutions
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # daily at 08:00 IST
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Number of recent accepted submissions to check"
+        required: false
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run sync
+        env:
+          LEETCODE_USERNAME: KhruMSW2fR
+          LEETCODE_SESSION: ${{ secrets.LEETCODE_SESSION }}
+          LEETCODE_CSRF_TOKEN: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          LEETCODE_LIMIT: ${{ github.event.inputs.limit || '50' }}
+        run: python sync_leetcode.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "leetcode-sync[bot]"
+          git config user.email "leetcode-sync[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: sync leetcode solutions ($(date -u +'%Y-%m-%d'))"
+          git push
