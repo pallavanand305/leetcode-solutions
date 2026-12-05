@@ -1,24 +1,24 @@
 {
   "seen_submission_ids": [
-    "2202984161",
-    "2203587952",
-    "2206900692",
-    "2208311726",
+    "2199034948",
     "2196992481",
-    "2204311254",
-    "2209801953",
     "2209008124",
     "2198357680",
-    "2199034948",
-    "2206154418",
-    "2207578388",
-    "2200319102",
-    "2197663926",
     "2199664664",
-    "2202269907",
-    "2200974088",
-    "2204915148",
+    "2203587952",
+    "2202984161",
+    "2200319102",
     "2201890275",
+    "2206900692",
+    "2206154418",
+    "2209801953",
+    "2200974088",
+    "2204311254",
+    "2197663926",
+    "2202269907",
+    "2208311726",
+    "2204915148",
+    "2207578388",
     "2205556610"
   ],
   "problems": {
@@ -28,10 +28,9 @@
       "slug": "calculate-digit-sum-of-a-string",
       "difficulty": "Easy",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/2243-calculate-digit-sum-of-a-string.py",
       "last_submission_id": "2196992481",
-      "last_timestamp": "1794798366",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1794798366"
     },
     "minimum-changes-to-make-k-semi-palindromes::python3": {
       "id": "2911",
@@ -39,10 +38,9 @@
       "slug": "minimum-changes-to-make-k-semi-palindromes",
       "difficulty": "Hard",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/2911-minimum-changes-to-make-k-semi-palindromes.py",
       "last_submission_id": "2197663926",
-      "last_timestamp": "1794880331",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1794880331"
     },
     "minimum-number-of-changes-to-make-binary-string-beautiful::python3": {
       "id": "2914",
@@ -50,10 +48,9 @@
       "slug": "minimum-number-of-changes-to-make-binary-string-beautiful",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py",
       "last_submission_id": "2198357680",
-      "last_timestamp": "1794965918",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1794965918"
     },
     "minimum-score-by-changing-two-elements::python3": {
       "id": "2567",
@@ -61,10 +58,9 @@
       "slug": "minimum-score-by-changing-two-elements",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/2567-minimum-score-by-changing-two-elements.py",
       "last_submission_id": "2199034948",
-      "last_timestamp": "1795054822",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795054822"
     },
     "maximize-consecutive-elements-in-an-array-after-modification::python3": {
       "id": "3041",
@@ -72,10 +68,9 @@
       "slug": "maximize-consecutive-elements-in-an-array-after-modification",
       "difficulty": "Hard",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3041-maximize-consecutive-elements-in-an-array-after-modification.py",
       "last_submission_id": "2199664664",
-      "last_timestamp": "1795136482",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795136482"
     },
     "find-subtree-sizes-after-changes::python3": {
       "id": "3331",
@@ -83,10 +78,9 @@
       "slug": "find-subtree-sizes-after-changes",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3331-find-subtree-sizes-after-changes.py",
       "last_submission_id": "2200319102",
-      "last_timestamp": "1795234916",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795234916"
     },
     "check-if-all-as-appears-before-all-bs::python3": {
       "id": "2124",
@@ -94,10 +88,9 @@
       "slug": "check-if-all-as-appears-before-all-bs",
       "difficulty": "Easy",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/2124-check-if-all-as-appears-before-all-bs.py",
       "last_submission_id": "2200974088",
-      "last_timestamp": "1795318000",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795318000"
     },
     "product-of-the-last-k-numbers::python3": {
       "id": "1352",
@@ -105,10 +98,9 @@
       "slug": "product-of-the-last-k-numbers",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/1352-product-of-the-last-k-numbers.py",
       "last_submission_id": "2201890275",
-      "last_timestamp": "1795434795",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795434795"
     },
     "maximum-subarray-with-equal-products::python3": {
       "id": "3411",
@@ -116,10 +108,9 @@
       "slug": "maximum-subarray-with-equal-products",
       "difficulty": "Easy",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3411-maximum-subarray-with-equal-products.py",
       "last_submission_id": "2202269907",
-      "last_timestamp": "1795487149",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795487149"
     },
     "smallest-unique-subarray::python3": {
       "id": "3934",
@@ -127,10 +118,9 @@
       "slug": "smallest-unique-subarray",
       "difficulty": "Hard",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3934-smallest-unique-subarray.py",
       "last_submission_id": "2202984161",
-      "last_timestamp": "1795582352",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795582352"
     },
     "stone-removal-game::python3": {
       "id": "3360",
@@ -138,10 +128,9 @@
       "slug": "stone-removal-game",
       "difficulty": "Easy",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3360-stone-removal-game.py",
       "last_submission_id": "2203587952",
-      "last_timestamp": "1795662478",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795662478"
     },
     "maximum-number-of-items-from-sale-i::python3": {
       "id": "3946",
@@ -149,10 +138,9 @@
       "slug": "maximum-number-of-items-from-sale-i",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3946-maximum-number-of-items-from-sale-i.py",
       "last_submission_id": "2204311254",
-      "last_timestamp": "1795754514",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795754514"
     },
     "maximum-number-of-items-from-sale-ii::python3": {
       "id": "3947",
@@ -160,10 +148,9 @@
       "slug": "maximum-number-of-items-from-sale-ii",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3947-maximum-number-of-items-from-sale-ii.py",
       "last_submission_id": "2204915148",
-      "last_timestamp": "1795842218",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795842218"
     },
     "process-restricted-friend-requests::python3": {
       "id": "2076",
@@ -171,10 +158,9 @@
       "slug": "process-restricted-friend-requests",
       "difficulty": "Hard",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/2076-process-restricted-friend-requests.py",
       "last_submission_id": "2205556610",
-      "last_timestamp": "1795924983",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1795924983"
     },
     "apply-discount-every-n-orders::python3": {
       "id": "1357",
@@ -182,10 +168,9 @@
       "slug": "apply-discount-every-n-orders",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/1357-apply-discount-every-n-orders.py",
       "last_submission_id": "2206154418",
-      "last_timestamp": "1796009042",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1796009042"
     },
     "ugly-number-iii::python3": {
       "id": "1201",
@@ -193,10 +178,9 @@
       "slug": "ugly-number-iii",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/1201-ugly-number-iii.py",
       "last_submission_id": "2206900692",
-      "last_timestamp": "1796101750",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1796101750"
     },
     "smallest-string-with-swaps::python3": {
       "id": "1202",
@@ -204,10 +188,9 @@
       "slug": "smallest-string-with-swaps",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/1202-smallest-string-with-swaps.py",
       "last_submission_id": "2207578388",
-      "last_timestamp": "1796181787",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1796181787"
     },
     "sort-items-by-groups-respecting-dependencies::python3": {
       "id": "1203",
@@ -215,10 +198,9 @@
       "slug": "sort-items-by-groups-respecting-dependencies",
       "difficulty": "Hard",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/1203-sort-items-by-groups-respecting-dependencies.py",
       "last_submission_id": "2208311726",
-      "last_timestamp": "1796268900",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1796268900"
     },
     "first-matching-character-from-both-ends::python3": {
       "id": "3884",
@@ -226,10 +208,9 @@
       "slug": "first-matching-character-from-both-ends",
       "difficulty": "Easy",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3884-first-matching-character-from-both-ends.py",
       "last_submission_id": "2209008124",
-      "last_timestamp": "1796354099",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1796354099"
     },
     "resulting-string-after-adjacent-removals::python3": {
       "id": "3561",
@@ -237,10 +218,9 @@
       "slug": "resulting-string-after-adjacent-removals",
       "difficulty": "Medium",
       "lang": "python3",
-      "file": "",
+      "file": "solutions/python3/3561-resulting-string-after-adjacent-removals.py",
       "last_submission_id": "2209801953",
-      "last_timestamp": "1796453849",
-      "note": "code unavailable (set LEETCODE_SESSION to fetch)"
+      "last_timestamp": "1796453849"
     }
   }
 }
