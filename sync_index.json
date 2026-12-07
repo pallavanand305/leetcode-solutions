@@ -1,26 +1,27 @@
 {
   "seen_submission_ids": [
+    "2211117820",
+    "2209801953",
+    "2207578388",
     "2209008124",
+    "2200319102",
+    "2199034948",
     "2197663926",
-    "2198357680",
-    "2202984161",
     "2200974088",
-    "2202269907",
-    "2204915148",
-    "2206154418",
-    "2203587952",
     "2204311254",
     "2199664664",
-    "2201890275",
-    "2210498827",
-    "2206900692",
-    "2199034948",
-    "2205556610",
-    "2209801953",
-    "2200319102",
+    "2204915148",
+    "2202984161",
+    "2202269907",
     "2196992481",
-    "2208311726",
-    "2207578388"
+    "2205556610",
+    "2206900692",
+    "2206154418",
+    "2203587952",
+    "2198357680",
+    "2210498827",
+    "2201890275",
+    "2208311726"
   ],
   "problems": {
     "calculate-digit-sum-of-a-string::python3": {
@@ -232,6 +233,16 @@
       "file": "solutions/python3/2097-valid-arrangement-of-pairs.py",
       "last_submission_id": "2210498827",
       "last_timestamp": "1796529082"
+    },
+    "minimum-number-of-food-buckets-to-feed-the-hamsters::python3": {
+      "id": "2086",
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "difficulty": "Medium",
+      "lang": "python3",
+      "file": "solutions/python3/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
+      "last_submission_id": "2211117820",
+      "last_timestamp": "1796609232"
     }
   }
 }
