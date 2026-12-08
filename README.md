@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **22**
-- Difficulty: Easy: 5, Medium: 11, Hard: 6
-- Languages: python3: 22
+- Synced problems: **23**
+- Difficulty: Easy: 5, Medium: 12, Hard: 6
+- Languages: python3: 23
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -29,6 +29,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | python3 | [2097-valid-arrangement-of-pairs.py](solutions/python3/2097-valid-arrangement-of-pairs.py) |
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | python3 | [2124-check-if-all-as-appears-before-all-bs.py](solutions/python3/2124-check-if-all-as-appears-before-all-bs.py) |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | python3 | [2243-calculate-digit-sum-of-a-string.py](solutions/python3/2243-calculate-digit-sum-of-a-string.py) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | python3 | [2256-minimum-average-difference.py](solutions/python3/2256-minimum-average-difference.py) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | python3 | [2567-minimum-score-by-changing-two-elements.py](solutions/python3/2567-minimum-score-by-changing-two-elements.py) |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 | [2911-minimum-changes-to-make-k-semi-palindromes.py](solutions/python3/2911-minimum-changes-to-make-k-semi-palindromes.py) |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | python3 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful.py](solutions/python3/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py) |
