@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **24**
-- Difficulty: Easy: 5, Medium: 12, Hard: 7
-- Languages: python3: 24
+- Synced problems: **25**
+- Difficulty: Easy: 5, Medium: 13, Hard: 7
+- Languages: python3: 25
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -30,6 +30,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | python3 | [2124-check-if-all-as-appears-before-all-bs.py](solutions/python3/2124-check-if-all-as-appears-before-all-bs.py) |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | python3 | [2243-calculate-digit-sum-of-a-string.py](solutions/python3/2243-calculate-digit-sum-of-a-string.py) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | python3 | [2256-minimum-average-difference.py](solutions/python3/2256-minimum-average-difference.py) |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | python3 | [2295-replace-elements-in-an-array.py](solutions/python3/2295-replace-elements-in-an-array.py) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | python3 | [2301-match-substring-after-replacement.py](solutions/python3/2301-match-substring-after-replacement.py) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | python3 | [2567-minimum-score-by-changing-two-elements.py](solutions/python3/2567-minimum-score-by-changing-two-elements.py) |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 | [2911-minimum-changes-to-make-k-semi-palindromes.py](solutions/python3/2911-minimum-changes-to-make-k-semi-palindromes.py) |
