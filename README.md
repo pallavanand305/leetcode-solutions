@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **25**
-- Difficulty: Easy: 5, Medium: 13, Hard: 7
-- Languages: python3: 25
+- Synced problems: **26**
+- Difficulty: Easy: 5, Medium: 14, Hard: 7
+- Languages: python3: 26
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -44,3 +44,4 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | python3 | [3934-smallest-unique-subarray.py](solutions/python3/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | python3 | [3946-maximum-number-of-items-from-sale-i.py](solutions/python3/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | python3 | [3947-maximum-number-of-items-from-sale-ii.py](solutions/python3/3947-maximum-number-of-items-from-sale-ii.py) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | python3 | [3983-subsequence-after-one-replacement.py](solutions/python3/3983-subsequence-after-one-replacement.py) |
