@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **26**
-- Difficulty: Easy: 5, Medium: 14, Hard: 7
-- Languages: python3: 26
+- Synced problems: **27**
+- Difficulty: Easy: 5, Medium: 15, Hard: 7
+- Languages: python3: 27
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -40,6 +40,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | python3 | [3360-stone-removal-game.py](solutions/python3/3360-stone-removal-game.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | python3 | [3411-maximum-subarray-with-equal-products.py](solutions/python3/3411-maximum-subarray-with-equal-products.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | python3 | [3561-resulting-string-after-adjacent-removals.py](solutions/python3/3561-resulting-string-after-adjacent-removals.py) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 | [3732-maximum-product-of-three-elements-after-one-replacement.py](solutions/python3/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | python3 | [3884-first-matching-character-from-both-ends.py](solutions/python3/3884-first-matching-character-from-both-ends.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | python3 | [3934-smallest-unique-subarray.py](solutions/python3/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | python3 | [3946-maximum-number-of-items-from-sale-i.py](solutions/python3/3946-maximum-number-of-items-from-sale-i.py) |
