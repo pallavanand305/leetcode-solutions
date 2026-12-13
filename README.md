@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **27**
-- Difficulty: Easy: 5, Medium: 15, Hard: 7
-- Languages: python3: 27
+- Synced problems: **28**
+- Difficulty: Easy: 6, Medium: 15, Hard: 7
+- Languages: python3: 28
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -24,6 +24,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | python3 | [1203-sort-items-by-groups-respecting-dependencies.py](solutions/python3/1203-sort-items-by-groups-respecting-dependencies.py) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | python3 | [1352-product-of-the-last-k-numbers.py](solutions/python3/1352-product-of-the-last-k-numbers.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | python3 | [1357-apply-discount-every-n-orders.py](solutions/python3/1357-apply-discount-every-n-orders.py) |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | python3 | [1844-replace-all-digits-with-characters.py](solutions/python3/1844-replace-all-digits-with-characters.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | python3 | [2076-process-restricted-friend-requests.py](solutions/python3/2076-process-restricted-friend-requests.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py](solutions/python3/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | python3 | [2097-valid-arrangement-of-pairs.py](solutions/python3/2097-valid-arrangement-of-pairs.py) |
