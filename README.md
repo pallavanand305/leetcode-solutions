@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **30**
-- Difficulty: Easy: 6, Medium: 17, Hard: 7
-- Languages: python3: 30
+- Synced problems: **31**
+- Difficulty: Easy: 6, Medium: 18, Hard: 7
+- Languages: python3: 31
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -44,6 +44,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | python3 | [3561-resulting-string-after-adjacent-removals.py](solutions/python3/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 | [3732-maximum-product-of-three-elements-after-one-replacement.py](solutions/python3/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | python3 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](solutions/python3/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | python3 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py](solutions/python3/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | python3 | [3884-first-matching-character-from-both-ends.py](solutions/python3/3884-first-matching-character-from-both-ends.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | python3 | [3934-smallest-unique-subarray.py](solutions/python3/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | python3 | [3946-maximum-number-of-items-from-sale-i.py](solutions/python3/3946-maximum-number-of-items-from-sale-i.py) |
