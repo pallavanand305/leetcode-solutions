@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **33**
-- Difficulty: Easy: 7, Medium: 19, Hard: 7
-- Languages: python3: 33
+- Synced problems: **35**
+- Difficulty: Easy: 8, Medium: 19, Hard: 8
+- Languages: python3: 35
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -34,6 +34,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 2124 | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | python3 | [2124-check-if-all-as-appears-before-all-bs.py](solutions/python3/2124-check-if-all-as-appears-before-all-bs.py) |
 | 2243 | [Calculate Digit Sum of a String](https://leetcode.com/problems/calculate-digit-sum-of-a-string/) | Easy | python3 | [2243-calculate-digit-sum-of-a-string.py](solutions/python3/2243-calculate-digit-sum-of-a-string.py) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | python3 | [2256-minimum-average-difference.py](solutions/python3/2256-minimum-average-difference.py) |
+| 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | python3 |  |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | python3 | [2295-replace-elements-in-an-array.py](solutions/python3/2295-replace-elements-in-an-array.py) |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | python3 | [2301-match-substring-after-replacement.py](solutions/python3/2301-match-substring-after-replacement.py) |
 | 2567 | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | Medium | python3 | [2567-minimum-score-by-changing-two-elements.py](solutions/python3/2567-minimum-score-by-changing-two-elements.py) |
@@ -43,6 +44,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Medium | python3 | [3331-find-subtree-sizes-after-changes.py](solutions/python3/3331-find-subtree-sizes-after-changes.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | python3 | [3360-stone-removal-game.py](solutions/python3/3360-stone-removal-game.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | python3 | [3411-maximum-subarray-with-equal-products.py](solutions/python3/3411-maximum-subarray-with-equal-products.py) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |  |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | python3 | [3561-resulting-string-after-adjacent-removals.py](solutions/python3/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 | [3732-maximum-product-of-three-elements-after-one-replacement.py](solutions/python3/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | python3 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](solutions/python3/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
