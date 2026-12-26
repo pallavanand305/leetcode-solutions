@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **35**
-- Difficulty: Easy: 8, Medium: 19, Hard: 8
-- Languages: python3: 35
+- Synced problems: **36**
+- Difficulty: Easy: 8, Medium: 20, Hard: 8
+- Languages: python3: 36
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -19,6 +19,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
 | # | Title | Difficulty | Language | File |
 |---|-------|------------|----------|------|
+| 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | python3 |  |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | python3 | [1201-ugly-number-iii.py](solutions/python3/1201-ugly-number-iii.py) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | python3 | [1202-smallest-string-with-swaps.py](solutions/python3/1202-smallest-string-with-swaps.py) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | python3 | [1203-sort-items-by-groups-respecting-dependencies.py](solutions/python3/1203-sort-items-by-groups-respecting-dependencies.py) |
