@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **36**
-- Difficulty: Easy: 8, Medium: 20, Hard: 8
-- Languages: python3: 36
+- Synced problems: **37**
+- Difficulty: Easy: 9, Medium: 20, Hard: 8
+- Languages: python3: 37
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -49,6 +49,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | python3 | [3561-resulting-string-after-adjacent-removals.py](solutions/python3/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 | [3732-maximum-product-of-three-elements-after-one-replacement.py](solutions/python3/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | python3 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](solutions/python3/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | python3 |  |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | python3 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py](solutions/python3/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | python3 | [3884-first-matching-character-from-both-ends.py](solutions/python3/3884-first-matching-character-from-both-ends.py) |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | python3 | [3934-smallest-unique-subarray.py](solutions/python3/3934-smallest-unique-subarray.py) |
