@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **37**
-- Difficulty: Easy: 9, Medium: 20, Hard: 8
-- Languages: python3: 37
+- Synced problems: **38**
+- Difficulty: Easy: 10, Medium: 20, Hard: 8
+- Languages: python3: 38
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -52,6 +52,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | python3 |  |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | python3 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py](solutions/python3/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | python3 | [3884-first-matching-character-from-both-ends.py](solutions/python3/3884-first-matching-character-from-both-ends.py) |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | python3 |  |
 | 3934 | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | python3 | [3934-smallest-unique-subarray.py](solutions/python3/3934-smallest-unique-subarray.py) |
 | 3946 | [Maximum Number of Items From Sale I](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | python3 | [3946-maximum-number-of-items-from-sale-i.py](solutions/python3/3946-maximum-number-of-items-from-sale-i.py) |
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | python3 | [3947-maximum-number-of-items-from-sale-ii.py](solutions/python3/3947-maximum-number-of-items-from-sale-ii.py) |
