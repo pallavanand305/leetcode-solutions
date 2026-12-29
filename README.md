@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **38**
-- Difficulty: Easy: 10, Medium: 20, Hard: 8
-- Languages: python3: 38
+- Synced problems: **39**
+- Difficulty: Easy: 10, Medium: 20, Hard: 9
+- Languages: python3: 39
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -45,6 +45,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 3331 | [Find Subtree Sizes After Changes](https://leetcode.com/problems/find-subtree-sizes-after-changes/) | Medium | python3 | [3331-find-subtree-sizes-after-changes.py](solutions/python3/3331-find-subtree-sizes-after-changes.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | python3 | [3360-stone-removal-game.py](solutions/python3/3360-stone-removal-game.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | python3 | [3411-maximum-subarray-with-equal-products.py](solutions/python3/3411-maximum-subarray-with-equal-products.py) |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | python3 |  |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |  |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | python3 | [3561-resulting-string-after-adjacent-removals.py](solutions/python3/3561-resulting-string-after-adjacent-removals.py) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 | [3732-maximum-product-of-three-elements-after-one-replacement.py](solutions/python3/3732-maximum-product-of-three-elements-after-one-replacement.py) |
