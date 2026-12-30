@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **39**
-- Difficulty: Easy: 10, Medium: 20, Hard: 9
-- Languages: python3: 39
+- Synced problems: **40**
+- Difficulty: Easy: 11, Medium: 20, Hard: 9
+- Languages: python3: 40
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -28,6 +28,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | python3 | [1844-replace-all-digits-with-characters.py](solutions/python3/1844-replace-all-digits-with-characters.py) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | python3 |  |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | python3 | [1992-find-all-groups-of-farmland.py](solutions/python3/1992-find-all-groups-of-farmland.py) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | python3 |  |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | python3 | [2076-process-restricted-friend-requests.py](solutions/python3/2076-process-restricted-friend-requests.py) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py](solutions/python3/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
 | 2097 | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | python3 | [2097-valid-arrangement-of-pairs.py](solutions/python3/2097-valid-arrangement-of-pairs.py) |
