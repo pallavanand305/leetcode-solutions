@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **40**
-- Difficulty: Easy: 11, Medium: 20, Hard: 9
-- Languages: python3: 40
+- Synced problems: **42**
+- Difficulty: Easy: 13, Medium: 20, Hard: 9
+- Languages: python3: 42
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -19,12 +19,14 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
 | # | Title | Difficulty | Language | File |
 |---|-------|------------|----------|------|
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | python3 |  |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | python3 |  |
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | python3 | [1201-ugly-number-iii.py](solutions/python3/1201-ugly-number-iii.py) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | python3 | [1202-smallest-string-with-swaps.py](solutions/python3/1202-smallest-string-with-swaps.py) |
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | python3 | [1203-sort-items-by-groups-respecting-dependencies.py](solutions/python3/1203-sort-items-by-groups-respecting-dependencies.py) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | python3 | [1352-product-of-the-last-k-numbers.py](solutions/python3/1352-product-of-the-last-k-numbers.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | python3 | [1357-apply-discount-every-n-orders.py](solutions/python3/1357-apply-discount-every-n-orders.py) |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | python3 |  |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | python3 | [1844-replace-all-digits-with-characters.py](solutions/python3/1844-replace-all-digits-with-characters.py) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | python3 |  |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | python3 | [1992-find-all-groups-of-farmland.py](solutions/python3/1992-find-all-groups-of-farmland.py) |
