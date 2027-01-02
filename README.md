@@ -2,9 +2,9 @@
 
 Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 
-- Synced problems: **42**
-- Difficulty: Easy: 13, Medium: 20, Hard: 9
-- Languages: python3: 42
+- Synced problems: **43**
+- Difficulty: Easy: 14, Medium: 20, Hard: 9
+- Languages: python3: 43
 
 > Updated daily by GitHub Actions (`sync_leetcode.py`).
 
@@ -27,6 +27,7 @@ Auto-synced solutions for [@KhruMSW2fR](https://leetcode.com/u/KhruMSW2fR/).
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | python3 | [1352-product-of-the-last-k-numbers.py](solutions/python3/1352-product-of-the-last-k-numbers.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | python3 | [1357-apply-discount-every-n-orders.py](solutions/python3/1357-apply-discount-every-n-orders.py) |
 | 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | python3 |  |
+| 1796 | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | python3 |  |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | python3 | [1844-replace-all-digits-with-characters.py](solutions/python3/1844-replace-all-digits-with-characters.py) |
 | 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | python3 |  |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | python3 | [1992-find-all-groups-of-farmland.py](solutions/python3/1992-find-all-groups-of-farmland.py) |
